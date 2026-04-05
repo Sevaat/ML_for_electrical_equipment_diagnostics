@@ -1,0 +1,1 @@
+# ML_for_electrical_equipment_diagnostics
